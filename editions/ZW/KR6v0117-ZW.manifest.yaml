@@ -1,0 +1,56 @@
+canonical_identifier: bkk:krp/KR6v0117/ZW/v1
+canonical_location: https://kanripo.org/bkk/KR6v0117/ZW/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 如來九觀（擬）
+  identifiers:
+    krp: KR6v0117
+    cbeta: ZW11n0090
+    cbeta_old_id: ZW11n0090
+    authorityid: CA0008540
+    json_key: ZW0090
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW11/ZW11n0090.xml
+    old_id: ZW11n0090
+  edition:
+    short: ZW
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0117_001-ZW.yaml, hash: 'sha256:c6468ed97f727863fa34f54fc234e5e19f1e1d230aae86fd0379ff4896f791d5'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0117_001-ZW.markers.yaml, hash: 'sha256:f818726d82aa89ce603bd70dee1d43622ea9be2f70d10bb24eb49836fbd00e58'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0117_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 739
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0117_ZW_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0117_ZW_001-mulu-2
+    span:
+    - body
+    - 418
+    - 418
+  label: 錄文
+  type: mulu
+  level: 1
+hash: sha256:ccfc6c332755710fb60f21cd196cadfbd6a9e330194a5706d4b17fc5d9150ea7
